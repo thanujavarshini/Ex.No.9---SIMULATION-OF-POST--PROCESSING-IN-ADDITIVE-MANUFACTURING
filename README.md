@@ -52,7 +52,7 @@
 <img width="1058" height="562" alt="Screenshot 2026-12-06 233443" src="https://github.com/user-attachments/assets/7037a8d1-0142-4ee6-a0a6-d2e4c33b2643" />
 
 
-### Name: Thanuja Varshini P
+### Name: Thanuja Varshini S
 ### Register Number:26018967
 
 ## Result: 
